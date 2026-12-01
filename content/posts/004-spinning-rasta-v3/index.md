@@ -3,6 +3,7 @@
 title = 'Spinning class'
 date = 2026-05-30
 desc = 'The last version of my spinning class at the Tilburg University Sports Center.'
+tags = ["all", "sports"]
 
 [[links]]
 label = 'Spotify playlist'

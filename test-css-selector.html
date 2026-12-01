@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+        
+        html {
+            font-size: 62.5%;
+        }
+        
+        body {
+            font-size: 16px;
+            font-size: 1.6rem;
+            font-family: sans-serif;
+            max-width: 600px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        main#content {
+            margin: 20px 0;
+        }
+        
+        main#content label[for="tag-filter-select"] {
+            font-size: 1.0rem;
+            color: red;
+        }
+        
+        main#content #tag-filter-select {
+            font-size: 1.4rem;
+            font-family: inherit;
+            padding: 4px 8px;
+            margin: 16px 0;
+            border: 0;
+            background: transparent;
+        }
+    </style>
+</head>
+<body>
+    <h1>CSS Selector Test</h1>
+    
+    <main id="content">
+        <div class="tag-filter">
+            <label for="tag-filter-select">Filter:</label>
+            <select id="tag-filter-select" name="tag">
+                <option value="all">All</option>
+                <option value="research">Research</option>
+            </select>
+        </div>
+    </main>
+    
+    <p>The label should be red with 1.0rem font size.</p>
+</body>
+</html>

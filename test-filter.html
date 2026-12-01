@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>Tag Filter Test</title>
+    <style>
+        li.hidden { display: none; }
+        body { font-family: sans-serif; padding: 20px; }
+        select { margin-bottom: 20px; }
+    </style>
+</head>
+<body>
+    <label for="tag-filter">Filter by tag:</label>
+    <select id="tag-filter" name="tag">
+        <option value="all">All</option>
+        <option value="sports">Sports</option>
+        <option value="research">Research</option>
+        <option value="first author publication">First author publication</option>
+    </select>
+    <ul id="posts">
+        <li data-tags="all|research|first author publication">Post 1: EACL 2026</li>
+        <li data-tags="all|research|first author publication">Post 2: AMLaP 2026</li>
+        <li data-tags="all|sports">Post 3: Spinning class</li>
+        <li data-tags="all|research|first author publication">Post 4: CAWL 2024</li>
+        <li data-tags="all|research|first author publication">Post 5: EMNLP 2023</li>
+        <li data-tags="all|research">Post 6: Words in the World 2023</li>
+        <li data-tags="all|research|first author publication">Post 7: BNAIC 2022</li>
+        <li data-tags="all|research|first author publication">Post 8: CogSci 2021</li>
+        <li data-tags="all|research">Post 9: IEEE VIS 2018</li>
+    </ul>
+    <script>
+    document.addEventListener('DOMContentLoaded', function() {
+        var select = document.getElementById('tag-filter');
+        var posts = document.querySelectorAll('#posts li');
+
+        var urlParams = new URLSearchParams(window.location.search);
+        var currentTag = urlParams.get('tag') || 'all';
+        select.value = currentTag;
+
+        filterPosts(currentTag);
+
+        select.addEventListener('change', function() {
+            var tag = select.value;
+            var newUrl = window.location.pathname + '?tag=' + encodeURIComponent(tag);
+            window.history.pushState({}, '', newUrl);
+            filterPosts(tag);
+        });
+
+        function filterPosts(tag) {
+            posts.forEach(function(post) {
+                var tags = post.getAttribute('data-tags') || '';
+                var tagList = tags.split('|');
+                if (tag === 'all' || tagList.includes(tag)) {
+                    post.classList.remove('hidden');
+                } else {
+                    post.classList.add('hidden');
+                }
+            });
+        }
+    });
+    </script>
+</body>
+</html>

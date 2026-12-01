@@ -3,6 +3,7 @@ title = "Word Frequency Calibration Using External Information and Topic Models"
 date = 2026-07-01
 draft = false
 desc = "Hronsky, R., & Keuleers, E. A. AMLaP 2026 (Presented as a poster)."
+tags = ["all", "research", "first-author-publication"]
 
 [[links]]
 label = "code"

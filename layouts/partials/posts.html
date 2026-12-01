@@ -1,5 +1,60 @@
+<div class="tag-filter">
+    <!-- <label for="tag-filter-select">Show</label> -->
+    <select id="tag-filter-select" name="tag">
+        {{ range site.Params.tags }}
+        <option value="{{ .id }}">{{ .label }}</option>
+        {{ end }}
+    </select>
+    <button id="tag-filter-clear" style="display:none;">Remove filter</button>
+</div>
 <ul id="posts">
 {{- range where site.RegularPages "Type" "in" site.Params.mainSections }}
     {{ .Render "li" }}
 {{- end }}
 </ul>
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    var select = document.getElementById('tag-filter-select');
+    var clearBtn = document.getElementById('tag-filter-clear');
+    var posts = document.querySelectorAll('#posts li');
+
+    var urlParams = new URLSearchParams(window.location.search);
+    var currentTag = urlParams.get('tag') || 'all';
+    select.value = currentTag;
+
+    updateClearButton(currentTag);
+    filterPosts(currentTag);
+
+    select.addEventListener('change', function() {
+        var tag = select.value;
+        var newUrl = window.location.pathname + '?tag=' + encodeURIComponent(tag);
+        window.history.pushState({}, '', newUrl);
+        updateClearButton(tag);
+        filterPosts(tag);
+    });
+
+    clearBtn.addEventListener('click', function() {
+        select.value = 'all';
+        var newUrl = window.location.pathname;
+        window.history.pushState({}, '', newUrl);
+        updateClearButton('all');
+        filterPosts('all');
+    });
+
+    function updateClearButton(tag) {
+        clearBtn.style.display = (tag === 'all') ? 'none' : 'inline-block';
+    }
+
+    function filterPosts(tag) {
+        posts.forEach(function(post) {
+            var tags = post.getAttribute('data-tags') || '';
+            var tagList = tags.split(/\s+/).filter(function(t) { return t !== ''; });
+            if (tag === 'all' || tagList.includes(tag)) {
+                post.classList.remove('hidden');
+            } else {
+                post.classList.add('hidden');
+            }
+        });
+    }
+});
+</script>

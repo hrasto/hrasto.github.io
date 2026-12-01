@@ -4,6 +4,7 @@ title = 'Shakespeare audio: a tiny text and speech corpus'
 date = 2024-07-06T12:00:00+01:00
 draft = true
 desc = 'A tiny text-and-speech corpus built from tinyshakespeare.'
+tags = ["all", "research"]
 +++
 
 

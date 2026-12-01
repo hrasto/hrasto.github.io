@@ -12,6 +12,22 @@ pygmentsUseClasses = true
   email = "mail@rhronsky.com"
   dark = "auto"
   highlight = true
+  
+  [[params.tags]]
+    id = "all"
+    label = "All categories"
+  
+  [[params.tags]]
+    id = "sports"
+    label = "Sports"
+  
+  [[params.tags]]
+    id = "research"
+    label = "Research"
+  
+  [[params.tags]]
+    id = "first-author-publication"
+    label = "First author publication"
 
 [menu]
   [[menu.main]]
