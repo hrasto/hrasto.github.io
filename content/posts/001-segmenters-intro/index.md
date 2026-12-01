@@ -1,8 +1,11 @@
 +++
+
 title = 'Utilities for working with segmented corpora'
 date = 2024-03-15T17:59:35+01:00
 draft = true
+desc = 'Python library for reading hierarchically segmented sequences.'
 +++
+
 
 This weekend, I refreshed segutil (previously segmenters), a library containing Python structures suited for reading hierarchically segmented sequences. 
 The corpus class in this package provides an interface for iterating over sequential data with respect to different segmentations, their combinations, and nested segments across increasing degree of granularity. 

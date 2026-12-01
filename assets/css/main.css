@@ -220,33 +220,99 @@ main#content ul#posts {
     padding: 0;
 }
 
+/* index.html post item layout:
+   top row: date (left) + title (right), the main clickable area.
+   below: optional thumbnails, description and external links — not clickable
+   except the external links themselves. */
 main#content ul#posts li {
     margin: 8px 0;
     padding: 0;
-}
-
-main#content ul#posts small {
-    /* this part displays the date */
-    flex: 0 0 80px;
-    font-size: 0.8em;
-    color: var(--muted);
-    text-align: right; 
-}
-
-main#content ul#posts li a {
     display: flex;
-    align-items: baseline;
-    gap: 12px;
-    text-decoration: none;
-    line-height: 1.15;
+    flex-direction: column;
+    gap: 2px;
 }
 
-main#content ul#posts li a:hover {
+main#content ul#posts li a.post-link {
+    display: flex;
+    gap: 12px;
+    align-items: baseline;
+    text-decoration: none;
+    color: var(--link);
+}
+
+main#content ul#posts li a.post-link:hover {
     color: var(--link-hover);
 }
 
-main#content ul#posts li a:hover small {
+main#content ul#posts li a.post-link:hover small {
     color: inherit;
+}
+
+main#content ul#posts li small.date {
+    /* this part displays the date */
+    flex: 0 0 80px;
+    font-size: 1.3rem;
+    color: var(--muted);
+    text-align: right;
+}
+
+main#content ul#posts li span {
+    flex: 1 1 auto;
+    min-width: 0;
+}
+
+main#content ul#posts li .details {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    /* align with the title's left edge (80px date + 12px gap) */
+    margin-left: 92px;
+}
+
+main#content ul#posts .thumbs {
+    display: flex;
+    gap: 6px;
+    flex-shrink: 0;
+}
+
+main#content ul#posts .thumbs img {
+    width: 40px;
+    height: 40px;
+    object-fit: cover;
+    border-radius: 4px;
+    flex-shrink: 0;
+}
+
+main#content ul#posts li small.desc {
+    font-size: 1.3rem;
+    color: var(--muted);
+    margin: 0;
+}
+
+main#content ul#posts .externals {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    flex-shrink: 0;
+}
+
+main#content ul#posts .externals a.external-link {
+    color: var(--muted);
+    text-decoration: underline;
+    font-size: 1.3rem;
+}
+
+main#content header#post-header .externals {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin-top: 4px;
+    font-size: 1.3rem;
+}
+
+main#content header#post-header .externals a.external-link {
+    color: var(--muted);
+    text-decoration: underline;
 }
 
 /* single.html styles */
@@ -260,7 +326,7 @@ main#content header#post-header h1 {
 
 main#content header#post-header > div {
     display: block;
-    font-size: 0.85em;
+    font-size: 1.3rem;
     color: var(--muted);
 }
 
@@ -273,7 +339,7 @@ main#content #toc {
 }
 
 main#content #toc h4 {
-    font-size: 1.06em;
+    font-size: 1.06rem;
     color: var(--toc-text);
     margin: 0;
 }
@@ -287,7 +353,7 @@ main#content #toc nav#TableOfContents > ul, main#content #toc nav#TableOfContent
 }
 
 main#content #toc ul, main#content #toc ol {
-    font-size: 0.98em;
+    font-size: 1rem;
     margin: 0;
     padding: 0 0 0 40px;
 }
@@ -325,7 +391,7 @@ main#content figure img {
 }
 
 main#content figure figcaption {
-    font-size: 0.92em;
+    font-size: 1rem;
     font-style: italic;
     line-height: 22px;
     text-align: center;
@@ -360,14 +426,13 @@ main#content pre {
 }
 
 main#content code {
-    font-size: 0.96em;
+    font-size: 1rem;
     padding: 0 5px;
 }
 
 main#content pre {
     display: block;
     overflow-x: auto;
-    font-size: 14px;
     font-size: 1.4rem;
     white-space: pre;
     margin: 20px 0;
@@ -380,16 +445,16 @@ main#content pre code {
 }
 
 main#content .footnotes {
-    font-size: 0.9em;
+    font-size: 1rem;
 }
 
 footer#footer {
     /* text-align: center; */
-    font-size: 14px;
     font-size: 1.4rem;
     font-weight: 400;
     color: var(--footer);
     margin: 40px 0;
+    text-align: center;
 }
 
 .back-to-top {

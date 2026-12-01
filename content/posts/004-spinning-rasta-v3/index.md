@@ -1,9 +1,14 @@
 +++
+
 title = 'Spinning class'
 date = 2026-05-30
-+++
+desc = 'The last version of my spinning class at the Tilburg University Sports Center.'
 
-[11 tracks on Spotify](https://open.spotify.com/playlist/5p14A34pT8Nyum66Fk8Wo7) + [1 track on Soundcloud](https://soundcloud.com/user-635032897/blazy-interlude-ft-aura-vortex?utm_source=clipboard&utm_medium=text&utm_campaign=social_sharing)
+[[links]]
+label = 'Spotify playlist'
+url = 'https://open.spotify.com/playlist/5p14A34pT8Nyum66Fk8Wo7'
+
++++
 
 This is a ±1 hour long musical workout: all intervals are timed for drops and changes of intensity in the music. It is a mixture of drum'n'bass (moderate speed), psytrance (climbing), and metal (high speed). 
 The overall idea is to build up the intensity bit by bit, until about a third of the workout, where we should be hitting the "threshold"; from then on, there are mostly high-intensity songs interspersed with recovery periods. 

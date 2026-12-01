@@ -1,6 +1,31 @@
 <li>
-    <a href="{{ .Permalink }}">
-        <small><time>{{ .Date | time.Format (i18n "posts.date") }}</time></small>
+    {{ $external_url := .Params.external_url }}
+    <a href="{{ if $external_url }}{{ $external_url }}{{ else }}{{ .Permalink }}{{ end }}"
+       class="post-link"
+       {{ if $external_url }}target="_blank" rel="noopener noreferrer"{{ end }}>
+        <small class="date"><time>{{ .Date | time.Format (i18n "posts.date") }}</time></small>
         <span>{{ .Title }}</span>
     </a>
+    {{ $thumbs := .Resources.ByType "image" }}
+    {{ if or $thumbs .Params.desc .Params.links }}
+        <div class="details">
+            {{ if $thumbs }}
+                <div class="thumbs">
+                    {{ range (first 5 $thumbs) }}
+                        <img src="{{ .RelPermalink }}" width="40" height="40" alt="" loading="lazy">
+                    {{ end }}
+                </div>
+            {{ end }}
+            {{ if .Params.desc }}
+                <small class="desc">{{ .Params.desc }}</small>
+            {{ end }}
+            {{ with .Params.links }}
+                <div class="externals">
+                    {{ range . }}
+                        <a href="{{ .url }}" class="external-link">{{ .label }}</a>
+                    {{ end }}
+                </div>
+            {{ end }}
+        </div>
+    {{ end }}
 </li>

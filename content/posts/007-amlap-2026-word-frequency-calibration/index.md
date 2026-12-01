@@ -1,7 +1,16 @@
 +++
-title = 'AMLaP 2026 poster: Word Frequency Calibration'
-date = 2026-07-02
+title = "Word Frequency Calibration Using External Information and Topic Models"
+date = 2026-07-01
 draft = false
+desc = "Hronsky, R., & Keuleers, E. A. AMLaP 2026 (Presented as a poster)."
+
+[[links]]
+label = "code"
+url = "https://github.com/hrasto/amlap26-word-frequency-calibration"
+
+[[links]]
+label = "abstract"
+url = "/amlap2026-word-frequency.pdf"
 +++
 
 I will be presenting a poster at AMLaP 2026, co-authored with Emmanuel Keuleers; this post will briefly introduce the work. 
@@ -12,6 +21,6 @@ To explore this issue, we used topic models, which I will briefly introduce. A t
 
 In 2021, we published an article where we used topic models to show that topic mixtures can explain several percentage-points more variance in lexical decision times than classic frequencies. However, this work only showed a "skyline" of how much percentage topics can explain, when using the target variable itself to calibrate the topic mixture. In the abstract submitted to AMLaP, we experimented with external "seeds" to calibrate the mixture instead. The procedure and results are presented in the abstract -- see it for yourself, if interested: 
 
-- [Read about word frequency calibration in the abstract](/amlap2026-word-frequency.pdf)
+- [Abstract PdF](/amlap2026-word-frequency.pdf)
 - [Check the code on GitHub](https://github.com/hrasto/amlap26-word-frequency-calibration)
 - [2021 Article](https://escholarship.org/uc/item/2mm461qs)

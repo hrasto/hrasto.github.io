@@ -10,8 +10,15 @@
                 <time>{{ .Date | time.Format (i18n "post.created") }}</time>
             {{ else }}
                 <time>{{ .Lastmod | time.Format (i18n "post.updated") }}</time>
-            {{ end }}
+            {{ end -}}
         {{- end -}}
+        {{ with .Params.links }}
+            <div class="externals">
+                {{ range . }}
+                    <a href="{{ .url }}" class="external-link">{{ .label }}</a>
+                {{ end }}
+            </div>
+        {{ end }}
         </div>
     </header>
     {{- .Content -}}
