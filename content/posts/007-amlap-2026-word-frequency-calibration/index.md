@@ -23,5 +23,5 @@ To explore this issue, we used topic models, which I will briefly introduce. A t
 In 2021, we published an article where we used topic models to show that topic mixtures can explain several percentage-points more variance in lexical decision times than classic frequencies. However, this work only showed a "skyline" of how much percentage topics can explain, when using the target variable itself to calibrate the topic mixture. In the abstract submitted to AMLaP, we experimented with external "seeds" to calibrate the mixture instead. The procedure and results are presented in the abstract -- see it for yourself, if interested: 
 
 - [Abstract PdF](/amlap2026-word-frequency.pdf)
-- [Check the code on GitHub](https://github.com/hrasto/amlap26-word-frequency-calibration)
-- [2021 Article](https://escholarship.org/uc/item/2mm461qs)
+- [Code on GitHub](https://github.com/hrasto/amlap26-word-frequency-calibration)
+- [The 2021 Article](https://escholarship.org/uc/item/2mm461qs)
