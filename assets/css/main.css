@@ -28,7 +28,6 @@ html {
 
 @media (min-width: 770px) {
     html {
-        --font-title: 2.4rem;
         --font-main: 1.6rem;
         --font-muted: 1.3rem;
         --profile-picture-size: 45px; 
@@ -57,6 +56,7 @@ button.ctrl {
     background-color: transparent;
     border: none;
     cursor: pointer;
+    padding: 0;
 }
 
 button.ctrl:hover {
@@ -67,8 +67,17 @@ header#banner {
     position: relative;
     display: flex;
     align-items: center;
-    min-height: 40px;
+    min-height: var(--profile-picture-size);
     padding: 28px 0 15px 0;
+}
+
+header#banner div.right-side {
+    margin-left: auto;
+    padding-right: 68px; /* because of the profile picture toggle which has position: absolute; */
+}
+
+header#banner div.right-side button.ctrl {
+    margin-left: 18px;
 }
 
 header#banner .profile-picture-toggle {
@@ -117,20 +126,18 @@ header#banner .profile-picture-toggle[aria-expanded="true"] .profile-picture {
     }
 }
 
-header#banner .theme-toggle {
+/* header#banner .theme-toggle {
     height: 40px;
-    margin-left: auto;
-    margin-right: 68px;
     padding: 0;
     border: 0;
     line-height: 1;
     white-space: nowrap;
     cursor: pointer;
-}
-
+} */
+/* 
 header#banner .theme-toggle:hover {
     color: var(--text); 
-}
+} */
 
 header#banner .theme-toggle .light-mode-label,
 html[data-theme="dark"] header#banner .theme-toggle .dark-mode-label {
@@ -141,18 +148,17 @@ html[data-theme="dark"] header#banner .theme-toggle .light-mode-label {
     display: inline;
 }
 
-header#banner h2 {
-    font-size: var(--font-title);
+header#banner h1 {
     margin: 0;
     /* text-transform: capitalize; */
 }
 
-header#banner h2 a {
+header#banner h1 a {
     color: var(--title-name);
     text-decoration: none;
 }
 
-header#banner h2 a:hover {
+header#banner h1 a:hover {
     /* text-decoration: underline; */
     color: var(--text);
 }
@@ -167,7 +173,7 @@ header#banner .back-button {
     font-size: var(--font-main);
     font-weight: bold;
     cursor: pointer;
-    /* text-transform: ; */
+    height: var(--profile-picture-size);
 }
 
 header#banner .back-button:hover {
@@ -191,15 +197,16 @@ main#content h4,
 main#content h5,
 main#content h6 {
     /* margin-bottom: 1rem; */
-    line-height: 1.25;
+    /* margin: 0.6rem 0 0.5rem 0; */
+    line-height: 1.2;
 }
 
-main#content h1 {
-    font-size: calc(var(--font-main) * 1.25);
+h1, main#content h1 {
+    font-size: calc(var(--font-main) * 1.7);
 }
 
 main#content h2 {
-    font-size: calc(var(--font-main) * 1.125);
+    font-size: calc(var(--font-main) * 1.45);
 }
 
 main#content h3,
@@ -282,7 +289,7 @@ main#content #tag-filter-clear:hover {
    below: optional thumbnails, description and external links — not clickable
    except the external links themselves. */
 main#content ul#posts li {
-    margin: 8px 0;
+    margin: 10px 0;
     padding: 0;
     display: flex;
     flex-direction: column;
@@ -345,6 +352,7 @@ main#content ul#posts li small.desc {
     font-size: var(--font-muted);
     color: var(--muted);
     margin: 0;
+    line-height: 1.3;
 }
 
 main#content ul#posts .externals {
@@ -354,7 +362,8 @@ main#content ul#posts .externals {
     flex-shrink: 0;
 }
 
-main#content ul#posts .externals a.external-link {
+main#content ul#posts .externals a.external-link,
+main#content header#post-header a.external-link {
     color: var(--muted);
     text-decoration: underline;
     font-size: var(--font-muted)
@@ -368,16 +377,11 @@ main#content header#post-header .externals {
     font-size: var(--font-muted)
 }
 
-main#content header#post-header .externals a.external-link {
-    color: var(--muted);
-    text-decoration: underline;
-}
-
 /* single.html styles */
 main#content header#post-header h1 {
     display: block;
-    font-size: calc(var(--font-title) * 1.15);
-    font-weight: 600;
+    /* font-size: calc(var(--font-title) * 1.15); */
+    /* font-weight: 600; */
 }
 
 main#content header#post-header > div {

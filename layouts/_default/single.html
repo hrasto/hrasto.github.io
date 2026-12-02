@@ -11,14 +11,15 @@
             {{ else }}
                 <time>{{ .Lastmod | time.Format (i18n "post.updated") }}</time>
             {{ end -}}
-        {{- end -}}
-        {{ with .Params.links }}
-            <div class="externals">
+            {{ with .Params.links }}
+                &nbsp;·&nbsp;External links: 
                 {{ range . }}
                     <a href="{{ .url }}" class="external-link">{{ .label }}</a>
                 {{ end }}
-            </div>
-        {{ end }}
+                <!-- <div class="externals">
+                </div> -->
+            {{ end }}
+        {{- end -}}
         </div>
     </header>
     {{- .Content -}}

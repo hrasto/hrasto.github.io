@@ -2,6 +2,14 @@
 
 Posts live as Hugo **page bundles** under `content/posts/<slug>/index.md`. Each bundle may also contain image resources (e.g. `thumb-01.png`) that are rendered as thumbnails on the post listing.
 
+## General page fields
+
+These fields apply to all pages (posts, CV, publications, etc.).
+
+| Field | Type | Notes |
+|-------|------|-------|
+| `showPrintButton` | boolean | If `true`, displays a "Print" button in the header to the left of the theme toggle. Hidden by default. |
+
 ## Required fields
 
 | Field | Type | Notes |
