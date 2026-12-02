@@ -71,6 +71,13 @@ header#banner {
     padding: 28px 0 15px 0;
 }
 
+header#banner div.left-side h1 { 
+    min-height: var(--profile-picture-size);
+    display: flex;
+    flex-direction: column;
+    justify-content: center; 
+}
+
 header#banner div.right-side {
     margin-left: auto;
     padding-right: 60px; /* because of the profile picture toggle which has position: absolute; */
@@ -157,7 +164,7 @@ html[data-theme="dark"] header#banner .theme-toggle .light-mode-label {
 header#banner h1 {
     margin: 0;
     /* text-transform: capitalize; */
-    height: var(--profile-picture-size);
+    /* height: var(--profile-picture-size); */
 }
 
 header#banner h1 a {
