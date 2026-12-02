@@ -71,7 +71,7 @@ header#banner {
     padding: 28px 0 15px 0;
 }
 
-header#banner div.left-side h1 { 
+header#banner h1 { 
     min-height: var(--profile-picture-size);
     display: flex;
     flex-direction: column;

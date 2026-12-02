@@ -1,5 +1,4 @@
 <header id="banner">
-    <div class='left-side'>
         <h1><a href="{{ .Site.BaseURL }}">{{ .Site.Title }}</a></h1>
     {{ if .IsPage -}}
     <button class="back-button" type="button" onclick="window.history.back()" hidden>← Back</button>
@@ -16,7 +15,7 @@
         })();
     </script>
     {{- end }}
-    </div>
+
     <div class="right-side">
         {{ if .Params.showPrintButton }}
         <button class="print-button ctrl" type="button" onclick="window.print()">Print/Download as PdF</button>
