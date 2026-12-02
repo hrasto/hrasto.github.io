@@ -12,7 +12,7 @@
                 <time>{{ .Lastmod | time.Format (i18n "post.updated") }}</time>
             {{ end -}}
             {{ with .Params.links }}
-                &nbsp;·&nbsp;External links: 
+                ·&nbsp;External links: 
                 {{ range . }}
                     <a href="{{ .url }}" class="external-link">{{ .label }}</a>
                 {{ end }}

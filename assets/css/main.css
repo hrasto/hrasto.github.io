@@ -80,6 +80,10 @@ header#banner div.right-side button.ctrl {
     margin-left: 18px;
 }
 
+header#banner div.right-side button.ctrl:first-child {
+    margin-left: 0;
+}
+
 header#banner .profile-picture-toggle {
     position: absolute;
     top: 28px;
