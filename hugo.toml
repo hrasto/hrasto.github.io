@@ -9,7 +9,7 @@ pygmentsUseClasses = true
 [params]
   description = "Rastislav's personal website"
   copyright = "Copyright © 2026 Rastislav Hronský"
-  email = "mail@rhronsky.com"
+  email = "r.hronsky@tilburguniversity.edu"
   dark = "auto"
   highlight = true
   
@@ -30,28 +30,6 @@ pygmentsUseClasses = true
     label = "First author publication"
 
 [menu]
-  [[menu.main]]
-    identifier = "posts"
-    name = "posts"
-    title = "posts"
-    url = "/posts/"
-    weight = 1
-    post = ","
-
-  [[menu.main]]
-    identifier = "publications"
-    name = "publications"
-    title = "publications"
-    url = "/publications/"
-    weight = 2
-    post = ","
-
-  [[menu.main]]
-    identifier = "cv"
-    name = "cv"
-    title = "cv"
-    url = "/cv/"
-    weight = 3
 
 [permalinks]
   posts = "/:title/"

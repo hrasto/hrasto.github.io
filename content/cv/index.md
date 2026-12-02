@@ -59,9 +59,7 @@ noTitle: true
 }
 </style>
 
-<div class="cv-print-btn">
-  <button onclick="window.print()">⬇ Print/Download as PDF</button>
-</div>
+<button class='ctrl' onclick="window.print()">Print/Download as PDF</button>
 
 # Rastislav Hronský
 
