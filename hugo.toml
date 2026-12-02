@@ -15,7 +15,7 @@ pygmentsUseClasses = true
   
   [[params.tags]]
     id = "all"
-    label = "All categories of posts"
+    label = "Showing all posts"
   
   [[params.tags]]
     id = "sports"
