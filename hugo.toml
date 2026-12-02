@@ -9,7 +9,7 @@ pygmentsUseClasses = true
 [params]
   description = "Rastislav's personal website"
   copyright = "Copyright © 2026 Rastislav Hronský"
-  email = "r.hronsky@tilburguniversity.edu"
+  email = "mail@rhronsky.com"
   dark = "auto"
   highlight = true
   
