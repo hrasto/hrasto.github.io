@@ -196,6 +196,11 @@ header#banner .back-button {
     height: var(--profile-picture-size);
 }
 
+header#banner h1[hidden],
+header#banner .back-button[hidden] {
+    display: none !important;
+}
+
 header#banner .back-button:hover {
     /* text-decoration: underline; */
     color: var(--text);
