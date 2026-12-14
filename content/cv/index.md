@@ -56,20 +56,22 @@ main#content p {
 
 # Rastislav Hronský - CV
 
-E-mail address: [mail@rhronsky.com](mailto:mail@rhronsky.com)
+Email: [mail@rhronsky.com](mailto:mail@rhronsky.com)
 
 ---
 
-## Research
+<!-- ## Research -->
 
-I have research experience with the following topics: tokenization, language modeling, evaluation methodology for NLP systems, language model generalisation and domain drift, distributional semantics, psycholinguistics. 
+I am a PhD candidate at TU Eindhoven in the Netherlands, supervised by Emmanuel Keuleers. My PhD research is complete and my thesis is under review by the committee; I expect to defend in spring 2027.
 
-List of publications:
+My research focuses on how the language data we sample shapes the models we build and the way we evaluate them: sampling bias in language corpora, evaluation methodology, tokenization and tokenizer evaluation, and language modeling. I have also worked on topic modeling, distributional semantics and psycholinguistics (visual word recognition, pseudocharacter rendering and generation).
+
+The following first-author papers form the basis of my thesis:
 
 <ul>
 <li>
 
-**Hronský, R. & Keuleers, E. A.** (2026). Addressing Sample Bias of Language Data in Vocabulary Creation and Evaluation. *Findings of EACL 2027.*
+**Hronský, R. & Keuleers, E. A.** (2027). Addressing Sample Bias of Language Data in Vocabulary Creation and Evaluation. *Findings of EACL 2027.*
 
 <li>
 
@@ -89,42 +91,29 @@ List of publications:
 
 </ul>
 
-My first-author publications are also listed at [https://hrasto.github.io/?tag=first-author-publication](https://hrasto.github.io/?tag=first-author-publication), where links to papers, code, or other resources can be found.
+Links to papers and code: [hrasto.github.io/?tag=first-author-publication](https://hrasto.github.io/?tag=first-author-publication)
 
-Other research interests include speech processing, machine translation, accessible language technologies, robotics, load prediction in energy grids, algorithmic monitoring.
-
-## Education
-
-<div class="cv-entry">
-<div class="cv-entry-header"><span class="role">PhD</span><span class="date">2020 – 2024</span></div>
-<div class='org'>Jheronimus Academy of Data Science / TU Eindhoven, NL</div>
-<p>
-Thesis: <em>Between Digital Text and Language Model: Role of Context in Language Sampling, Segmentation, and Representation</em>. <a href="/thesis-summary.pdf">Thesis summary.</a> Supervised by Emmanuel Keuleers. Topics: tokenization, evaluation, context-dependence, segmentation, unsupervised sentence representations, psycholinguistic modelling. Collaboration: systems for generating Chinese pseudocharacters. </p>
-</div>
-
-<div class="cv-entry">
-<div class="cv-entry-header"><span class="role">MSc, Cognitive Science and Artificial Intelligence</span><span class="date">2019 – 2020</span></div>
-<div class="org">Tilburg University, NL</div>
-</div>
-
-<div class="cv-entry">
-<div class="cv-entry-header"><span class="role">BSc, Computer Science (Scientific Computing)</span><span class="date">2015 – 2018</span></div>
-<div class="org">University of Vienna, AT</div>
-</div>
+Other research interests: efficient attention mechanisms, speech processing, machine translation and quality estimation, algorithmic monitoring, and load prediction in energy grids.
 
 ## Work Experience
+
+<div class="cv-entry">
+<div class="cv-entry-header"><span class="role">Thesis Completion & Independent Research</span><span class="date">Jul 2025 – present</span></div>
+<p>Wrote and submitted my PhD thesis. Completed the paper on sample bias in vocabulary creation and evaluation (<em>Findings of EACL 2027</em>). This period also included travel and an international move.</p>
+</div>
 
 <div class="cv-entry">
 <div class="cv-entry-header"><span class="role">Lecturer</span><span class="date">Jul 2024 – Jul 2025</span></div>
 <div class='org'>Tilburg University, Dept. of Cognitive Science and AI, Tilburg, NL · Part-time, on-site</div>
 <p>
-Taught Deep Learning (MSc Data Science & Society) and Data Structures & Algorithms (BSc CSAI). Responsibilities: teaching, practicals, assignment design, examination design and grading. Supervised 7 MSc theses (DSS); second-reader for additional theses.</p>
+Taught two courses: Deep Learning (MSc Data Science & Society) and Data Structures & Algorithms (BSc Cognitive Science & AI), covering lectures, practicals, assignment design and grading. Supervised 7 MSc thesis projects in Data Science & Society.</p>
+</div>
 
 <div class="cv-entry">
-<div class="cv-entry-header"><span class="role">PhD Student</span><span class="date">Jun 2020 – Jun 2024</span></div>
+<div class="cv-entry-header"><span class="role">PhD Student</span><span class="date">Jun 2020 – Jun 2024 (funded period)</span></div>
 <div class="org">Jheronimus Academy of Data Science (JADS), 's-Hertogenbosch, NL · Full-time</div>
 <p>
-Research at the intersection of NLP and psycholinguistics. Trained and evaluated neural LMs (Transformers, LSTMs, CNNs) and classical LMs (LDA, word2vec, LSA, n-grams) for text generation, word & sentence representation, etc. PyTorch, Keras, HuggingFace, Sklearn, Gensim, etc. Designed and deployed BERT-based text classification models for KPN (customer contact analytics). 5 peer-reviewed publications.</p>
+Research at the intersection of NLP and psycholinguistics. Trained and evaluated neural LMs (Transformers, LSTMs, CNNs) and classical LMs (LDA, word2vec, LSA, n-grams) for text generation and word & sentence representation, using PyTorch, Keras, Hugging Face, scikit-learn and Gensim. Designed and deployed BERT-based text classification models for KPN (customer contact analytics). 5 peer-reviewed publications.</p>
 <!-- <div class="cv-pills"><span class="cv-pill">PyTorch</span><span class="cv-pill">HuggingFace</span><span class="cv-pill">NLP</span><span class="cv-pill">LDA</span><span class="cv-pill">Transformers</span></div> -->
 </div>
 
@@ -149,7 +138,7 @@ Research at the intersection of NLP and psycholinguistics. Trained and evaluated
 <div class="cv-entry">
 <div class="cv-entry-header"><span class="role">Software Developer Intern</span><span class="date">Jul 2016</span></div>
 <div class="org">Siemens, Vienna, AT</div>
-<p>Built a server-side data visualisation dashboard for the Energy Management department. LAMP stack, ChartJS.</p>
+<p>Built a server-side data visualization dashboard for the Energy Management department. LAMP stack, ChartJS.</p>
 </div>
 
 <div class="cv-entry">
@@ -158,35 +147,33 @@ Research at the intersection of NLP and psycholinguistics. Trained and evaluated
 <p>Front-end implementations (HTML, CSS, JS, Google Maps API), PHP programming.</p>
 </div>
 
-## Fresh skills
+## Education
 
-<div class="cv-pills">
-<span class="cv-pill">Python</span>
-<span class="cv-pill">PyTorch</span>
-<span class="cv-pill">HuggingFace Transformers</span>
-<span class="cv-pill">scikit-learn</span>
-<span class="cv-pill">NLP / text classification</span>
-<span class="cv-pill">LDA / topic modelling</span>
-<span class="cv-pill">LSTM / CNN / Transformer</span>
-<span class="cv-pill">Git</span>
-<span class="cv-pill">Academic Writing</span>
+<div class="cv-entry">
+<div class="cv-entry-header"><span class="role">PhD</span><span class="date">2020 – 2027 (expected)</span></div>
+<div class='org'>Jheronimus Academy of Data Science / TU Eindhoven, NL</div>
+<p>
+Thesis: <em>Between Digital Text and Language Model: Role of Context in Language Sampling, Segmentation, and Representation</em>. <a href="/thesis-summary.pdf">Thesis summary.</a> Supervised by Emmanuel Keuleers.</p>
 </div>
 
-## Refreshable skills
-
-<div class="cv-pills">
-<span class="cv-pill">C++</span>
-<span class="cv-pill">C#</span>
-<span class="cv-pill">Unity</span>
-<span class="cv-pill">PHP / Symfony</span>
-<span class="cv-pill">JavaScript</span>
-<span class="cv-pill">SQL</span>
+<div class="cv-entry">
+<div class="cv-entry-header"><span class="role">MSc, Cognitive Science and Artificial Intelligence</span><span class="date">2019 – 2020</span></div>
+<div class="org">Tilburg University, NL</div>
 </div>
+
+<div class="cv-entry">
+<div class="cv-entry-header"><span class="role">BSc, Computer Science (Scientific Computing)</span><span class="date">2015 – 2018</span></div>
+<div class="org">University of Vienna, AT</div>
+</div>
+
+## Skills
+
+Python · pandas · NumPy · matplotlib · R · Statistical modeling · PyTorch · Hugging Face Transformers · scikit-learn · Keras · Gensim · Git · C# · C++ · SQL · Academic writing
 
 ## Languages
 
-English (fluent) · German (fluent) · Slovak (native) · Dutch (elementary) · Chinese (elementary)
+Slovak (native) · English (fluent) · German (fluent) · Dutch (elementary) · Chinese (elementary)
 
 ## Personal interests
 
-Running (marathon PB 3:05) · Road & mountain biking (raced as junior; worked as spinning instructor) · Bike touring (Tilburg → Bratislava) · Weight lifting · Nutrition
+Running (marathon PB 3:05) · Road & mountain biking (raced as junior; worked as spinning instructor in Tilburg) · Bike touring (Tilburg → Bratislava) · Weight lifting · Nutrition
