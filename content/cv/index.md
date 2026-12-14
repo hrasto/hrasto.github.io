@@ -173,7 +173,3 @@ Python · pandas · NumPy · matplotlib · R · Statistical modeling · PyTorch 
 ## Languages
 
 Slovak (native) · English (fluent) · German (fluent) · Dutch (elementary) · Chinese (elementary)
-
-## Personal interests
-
-Running (marathon PB 3:05) · Road & mountain biking (raced as junior; worked as spinning instructor in Tilburg) · Bike touring (Tilburg → Bratislava) · Weight lifting · Nutrition
