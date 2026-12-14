@@ -37,8 +37,16 @@ div.org { font-style: italic; opacity: 0.8; margin: 0; }
 @media print {
   .cv-print-btn { display: none; }
   nav, footer, .site-header, header { display: none !important; }
-  body { font-size: 11pt; }
-  a { color: inherit; text-decoration: none; }
+  @page { size: A4; margin: 1.5cm 1.7cm; }
+  html, html[data-theme="dark"] { color-scheme: light; --font-main: 1.3rem; --font-muted: 1.15rem; }
+  main#content { line-height: 1.4; }
+  main#content li { margin-bottom: 2px; }
+  html, body, main#content { background: #fff !important; }
+  body, main#content, main#content * { color: #111 !important; }
+  body { max-width: none; margin: 0; padding: 0; }
+  main#content a { color: #0b4f8a !important; text-decoration: none; }
+  main#content h2 { margin-top: 16px; margin-bottom: 8px; }
+  hr { border-color: #bbb; }
   .cv-section h2 { page-break-after: avoid; }
   .cv-entry { page-break-inside: avoid; }
 }
